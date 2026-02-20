@@ -12,7 +12,7 @@ Protótipo de uma plataforma para aluguel de jogos de tabuleiro *(boardgames)*, 
 # Tecnologias usadas
 - <kbd> HTML5 </kbd>
 - <kbd> CSS3 </kbd>
-- <kbd> JavaScrip </kbd>
+- <kbd> JavaScript </kbd>
 
 # Autor
 
